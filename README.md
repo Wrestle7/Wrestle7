@@ -1,10 +1,11 @@
 <div align="center">
 
-# 时春雨
+# Shicyu
 
 **Agent 工程化 / 大模型应用开发**
 
-北京工业大学计算机技术硕士在读，研究方向是药物推荐。
+Beijing University of Technology 
+北京工业大学计算机技术硕士在读，研二，研究方向是药物推荐。
 
 [项目](#ai-agent-projects) · [开源贡献](#开源贡献)
 
